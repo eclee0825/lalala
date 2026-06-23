@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="114" fill="#101820"/>
+  <!-- 막대 차트 아이콘 -->
+  <rect x="80"  y="310" width="72" height="122" rx="10" fill="#157054" opacity="0.55"/>
+  <rect x="176" y="240" width="72" height="192" rx="10" fill="#157054" opacity="0.75"/>
+  <rect x="272" y="170" width="72" height="262" rx="10" fill="#157054" opacity="0.90"/>
+  <rect x="368" y="100" width="72" height="332" rx="10" fill="#1a8f6e"/>
+  <!-- 상승 추세선 -->
+  <polyline points="116,290 212,220 308,150 404,82"
+    stroke="#22c97a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- 추세선 끝 점 -->
+  <circle cx="404" cy="82" r="16" fill="#22c97a"/>
+</svg>
